@@ -1,0 +1,326 @@
+Device cuda | Seeds [2296918439, 682387480, 1032962188, 3094217315, 967430873] | Results mnist_qgda_sweep.json
+q=0.0  run 1/5  seed=2296918439
+  Epoch 1/100  training loss 1.114417
+  Epoch 10/100  training loss 0.681152
+  Epoch 20/100  training loss 0.663674
+  Epoch 30/100  training loss 0.651525
+  Epoch 40/100  training loss 0.643512
+  Epoch 50/100  training loss 0.634727
+  Epoch 60/100  training loss 0.628857
+  Epoch 70/100  training loss 0.620505
+  Epoch 80/100  training loss 0.616918
+  Epoch 90/100  training loss 0.611083
+  Epoch 100/100  training loss 0.605732
+  ID rejected 11.47% | OOD rejected 99.82% | OOD AUROC 0.9964
+q=0.0  run 2/5  seed=682387480
+  Epoch 1/100  training loss 1.167733
+  Epoch 10/100  training loss 0.680510
+  Epoch 20/100  training loss 0.665257
+  Epoch 30/100  training loss 0.650038
+  Epoch 40/100  training loss 0.642512
+  Epoch 50/100  training loss 0.634084
+  Epoch 60/100  training loss 0.626226
+  Epoch 70/100  training loss 0.620428
+  Epoch 80/100  training loss 0.616627
+  Epoch 90/100  training loss 0.611745
+  Epoch 100/100  training loss 0.608560
+  ID rejected 10.85% | OOD rejected 99.18% | OOD AUROC 0.9887
+q=0.0  run 3/5  seed=1032962188
+  Epoch 1/100  training loss 1.200349
+  Epoch 10/100  training loss 0.678085
+  Epoch 20/100  training loss 0.663714
+  Epoch 30/100  training loss 0.652021
+  Epoch 40/100  training loss 0.641526
+  Epoch 50/100  training loss 0.633324
+  Epoch 60/100  training loss 0.625500
+  Epoch 70/100  training loss 0.618656
+  Epoch 80/100  training loss 0.615921
+  Epoch 90/100  training loss 0.608993
+  Epoch 100/100  training loss 0.607680
+  ID rejected 10.38% | OOD rejected 99.33% | OOD AUROC 0.9893
+q=0.0  run 4/5  seed=3094217315
+  Epoch 1/100  training loss 1.129262
+  Epoch 10/100  training loss 0.681114
+  Epoch 20/100  training loss 0.665587
+  Epoch 30/100  training loss 0.651246
+  Epoch 40/100  training loss 0.642243
+  Epoch 50/100  training loss 0.631674
+  Epoch 60/100  training loss 0.627015
+  Epoch 70/100  training loss 0.623035
+  Epoch 80/100  training loss 0.618736
+  Epoch 90/100  training loss 0.612436
+  Epoch 100/100  training loss 0.609760
+  ID rejected 10.84% | OOD rejected 99.53% | OOD AUROC 0.9939
+q=0.0  run 5/5  seed=967430873
+  Epoch 1/100  training loss 1.247331
+  Epoch 10/100  training loss 0.685109
+  Epoch 20/100  training loss 0.658828
+  Epoch 30/100  training loss 0.650038
+  Epoch 40/100  training loss 0.642425
+  Epoch 50/100  training loss 0.633040
+  Epoch 60/100  training loss 0.627884
+  Epoch 70/100  training loss 0.622745
+  Epoch 80/100  training loss 0.616576
+  Epoch 90/100  training loss 0.613184
+  Epoch 100/100  training loss 0.609014
+  ID rejected 10.32% | OOD rejected 98.41% | OOD AUROC 0.9877
+q=0.25  run 1/5  seed=2296918439
+  Epoch 1/100  training loss 1.358566
+  Epoch 10/100  training loss 0.927743
+  Epoch 20/100  training loss 0.907730
+  Epoch 30/100  training loss 0.893093
+  Epoch 40/100  training loss 0.883925
+  Epoch 50/100  training loss 0.873257
+  Epoch 60/100  training loss 0.867328
+  Epoch 70/100  training loss 0.858336
+  Epoch 80/100  training loss 0.853658
+  Epoch 90/100  training loss 0.847159
+  Epoch 100/100  training loss 0.842399
+  ID rejected 6.17% | OOD rejected 98.67% | OOD AUROC 0.9928
+q=0.25  run 2/5  seed=682387480
+  Epoch 1/100  training loss 1.395372
+  Epoch 10/100  training loss 0.927817
+  Epoch 20/100  training loss 0.908843
+  Epoch 30/100  training loss 0.891603
+  Epoch 40/100  training loss 0.880853
+  Epoch 50/100  training loss 0.871827
+  Epoch 60/100  training loss 0.863725
+  Epoch 70/100  training loss 0.856319
+  Epoch 80/100  training loss 0.853216
+  Epoch 90/100  training loss 0.848912
+  Epoch 100/100  training loss 0.844238
+  ID rejected 6.12% | OOD rejected 99.30% | OOD AUROC 0.9933
+q=0.25  run 3/5  seed=1032962188
+  Epoch 1/100  training loss 1.406966
+  Epoch 10/100  training loss 0.927209
+  Epoch 20/100  training loss 0.907622
+  Epoch 30/100  training loss 0.893459
+  Epoch 40/100  training loss 0.881126
+  Epoch 50/100  training loss 0.871269
+  Epoch 60/100  training loss 0.865308
+  Epoch 70/100  training loss 0.856706
+  Epoch 80/100  training loss 0.852715
+  Epoch 90/100  training loss 0.845110
+  Epoch 100/100  training loss 0.843636
+  ID rejected 5.96% | OOD rejected 99.32% | OOD AUROC 0.9923
+q=0.25  run 4/5  seed=3094217315
+  Epoch 1/100  training loss 1.365928
+  Epoch 10/100  training loss 0.927952
+  Epoch 20/100  training loss 0.910299
+  Epoch 30/100  training loss 0.892843
+  Epoch 40/100  training loss 0.880485
+  Epoch 50/100  training loss 0.869203
+  Epoch 60/100  training loss 0.863738
+  Epoch 70/100  training loss 0.859461
+  Epoch 80/100  training loss 0.854564
+  Epoch 90/100  training loss 0.848110
+  Epoch 100/100  training loss 0.845495
+  ID rejected 6.33% | OOD rejected 99.38% | OOD AUROC 0.9940
+q=0.25  run 5/5  seed=967430873
+  Epoch 1/100  training loss 1.450285
+  Epoch 10/100  training loss 0.931409
+  Epoch 20/100  training loss 0.901044
+  Epoch 30/100  training loss 0.891373
+  Epoch 40/100  training loss 0.881827
+  Epoch 50/100  training loss 0.871145
+  Epoch 60/100  training loss 0.863653
+  Epoch 70/100  training loss 0.859346
+  Epoch 80/100  training loss 0.852439
+  Epoch 90/100  training loss 0.848169
+  Epoch 100/100  training loss 0.844311
+  ID rejected 5.99% | OOD rejected 99.68% | OOD AUROC 0.9959
+q=0.5  run 1/5  seed=2296918439
+  Epoch 1/100  training loss 1.853389
+  Epoch 10/100  training loss 1.372958
+  Epoch 20/100  training loss 1.342876
+  Epoch 30/100  training loss 1.317984
+  Epoch 40/100  training loss 1.305860
+  Epoch 50/100  training loss 1.292758
+  Epoch 60/100  training loss 1.285032
+  Epoch 70/100  training loss 1.274750
+  Epoch 80/100  training loss 1.269588
+  Epoch 90/100  training loss 1.262755
+  Epoch 100/100  training loss 1.259376
+  ID rejected 2.91% | OOD rejected 95.67% | OOD AUROC 0.9909
+q=0.5  run 2/5  seed=682387480
+  Epoch 1/100  training loss 1.897976
+  Epoch 10/100  training loss 1.371834
+  Epoch 20/100  training loss 1.343593
+  Epoch 30/100  training loss 1.320277
+  Epoch 40/100  training loss 1.304711
+  Epoch 50/100  training loss 1.291976
+  Epoch 60/100  training loss 1.281970
+  Epoch 70/100  training loss 1.274174
+  Epoch 80/100  training loss 1.269989
+  Epoch 90/100  training loss 1.263375
+  Epoch 100/100  training loss 1.259953
+  ID rejected 2.88% | OOD rejected 93.14% | OOD AUROC 0.9860
+q=0.5  run 3/5  seed=1032962188
+  Epoch 1/100  training loss 1.916239
+  Epoch 10/100  training loss 1.369203
+  Epoch 20/100  training loss 1.340550
+  Epoch 30/100  training loss 1.321335
+  Epoch 40/100  training loss 1.305176
+  Epoch 50/100  training loss 1.293035
+  Epoch 60/100  training loss 1.282652
+  Epoch 70/100  training loss 1.275287
+  Epoch 80/100  training loss 1.268775
+  Epoch 90/100  training loss 1.261729
+  Epoch 100/100  training loss 1.259718
+  ID rejected 2.82% | OOD rejected 98.41% | OOD AUROC 0.9946
+q=0.5  run 4/5  seed=3094217315
+  Epoch 1/100  training loss 1.841620
+  Epoch 10/100  training loss 1.372507
+  Epoch 20/100  training loss 1.343559
+  Epoch 30/100  training loss 1.320305
+  Epoch 40/100  training loss 1.304073
+  Epoch 50/100  training loss 1.291164
+  Epoch 60/100  training loss 1.281643
+  Epoch 70/100  training loss 1.277065
+  Epoch 80/100  training loss 1.268920
+  Epoch 90/100  training loss 1.264793
+  Epoch 100/100  training loss 1.262256
+  ID rejected 2.77% | OOD rejected 98.82% | OOD AUROC 0.9958
+q=0.5  run 5/5  seed=967430873
+  Epoch 1/100  training loss 1.901306
+  Epoch 10/100  training loss 1.376462
+  Epoch 20/100  training loss 1.333811
+  Epoch 30/100  training loss 1.318878
+  Epoch 40/100  training loss 1.307238
+  Epoch 50/100  training loss 1.290859
+  Epoch 60/100  training loss 1.281362
+  Epoch 70/100  training loss 1.274144
+  Epoch 80/100  training loss 1.269727
+  Epoch 90/100  training loss 1.263440
+  Epoch 100/100  training loss 1.259954
+  ID rejected 2.98% | OOD rejected 99.54% | OOD AUROC 0.9974
+q=0.75  run 1/5  seed=2296918439
+  Epoch 1/100  training loss 2.914290
+  Epoch 10/100  training loss 2.078924
+  Epoch 20/100  training loss 2.016673
+  Epoch 30/100  training loss 1.976227
+  Epoch 40/100  training loss 1.962144
+  Epoch 50/100  training loss 1.942794
+  Epoch 60/100  training loss 1.930670
+  Epoch 70/100  training loss 1.921925
+  Epoch 80/100  training loss 1.915729
+  Epoch 90/100  training loss 1.908960
+  Epoch 100/100  training loss 1.904590
+  ID rejected 1.19% | OOD rejected 76.99% | OOD AUROC 0.9747
+q=0.75  run 2/5  seed=682387480
+  Epoch 1/100  training loss 2.972963
+  Epoch 10/100  training loss 2.070554
+  Epoch 20/100  training loss 2.013396
+  Epoch 30/100  training loss 1.980298
+  Epoch 40/100  training loss 1.956237
+  Epoch 50/100  training loss 1.939029
+  Epoch 60/100  training loss 1.926438
+  Epoch 70/100  training loss 1.917721
+  Epoch 80/100  training loss 1.914295
+  Epoch 90/100  training loss 1.908729
+  Epoch 100/100  training loss 1.904548
+  ID rejected 1.29% | OOD rejected 85.90% | OOD AUROC 0.9898
+q=0.75  run 3/5  seed=1032962188
+  Epoch 1/100  training loss 2.965441
+  Epoch 10/100  training loss 2.069123
+  Epoch 20/100  training loss 2.007664
+  Epoch 30/100  training loss 1.980923
+  Epoch 40/100  training loss 1.951705
+  Epoch 50/100  training loss 1.941254
+  Epoch 60/100  training loss 1.927934
+  Epoch 70/100  training loss 1.919807
+  Epoch 80/100  training loss 1.912478
+  Epoch 90/100  training loss 1.907939
+  Epoch 100/100  training loss 1.905323
+  ID rejected 1.28% | OOD rejected 85.97% | OOD AUROC 0.9941
+q=0.75  run 4/5  seed=3094217315
+  Epoch 1/100  training loss 2.891906
+  Epoch 10/100  training loss 2.073134
+  Epoch 20/100  training loss 2.013111
+  Epoch 30/100  training loss 1.976692
+  Epoch 40/100  training loss 1.953007
+  Epoch 50/100  training loss 1.938373
+  Epoch 60/100  training loss 1.927229
+  Epoch 70/100  training loss 1.922191
+  Epoch 80/100  training loss 1.912613
+  Epoch 90/100  training loss 1.908844
+  Epoch 100/100  training loss 1.905365
+  ID rejected 1.23% | OOD rejected 83.31% | OOD AUROC 0.9894
+q=0.75  run 5/5  seed=967430873
+  Epoch 1/100  training loss 2.942546
+  Epoch 10/100  training loss 2.080364
+  Epoch 20/100  training loss 1.999779
+  Epoch 30/100  training loss 1.977496
+  Epoch 40/100  training loss 1.958412
+  Epoch 50/100  training loss 1.943014
+  Epoch 60/100  training loss 1.929167
+  Epoch 70/100  training loss 1.921136
+  Epoch 80/100  training loss 1.913932
+  Epoch 90/100  training loss 1.907713
+  Epoch 100/100  training loss 1.903628
+  ID rejected 1.32% | OOD rejected 76.39% | OOD AUROC 0.9791
+q=0.9  run 1/5  seed=2296918439
+  Epoch 1/100  training loss 4.094546
+  Epoch 10/100  training loss 2.382084
+  Epoch 20/100  training loss 2.281586
+  Epoch 30/100  training loss 2.226151
+  Epoch 40/100  training loss 2.207907
+  Epoch 50/100  training loss 2.177349
+  Epoch 60/100  training loss 2.167090
+  Epoch 70/100  training loss 2.156847
+  Epoch 80/100  training loss 2.154684
+  Epoch 90/100  training loss 2.148138
+  Epoch 100/100  training loss 2.144435
+  ID rejected 0.24% | OOD rejected 35.32% | OOD AUROC 0.9891
+q=0.9  run 2/5  seed=682387480
+  Epoch 1/100  training loss 4.172682
+  Epoch 10/100  training loss 2.369581
+  Epoch 20/100  training loss 2.274369
+  Epoch 30/100  training loss 2.234221
+  Epoch 40/100  training loss 2.193342
+  Epoch 50/100  training loss 2.171792
+  Epoch 60/100  training loss 2.161501
+  Epoch 70/100  training loss 2.156415
+  Epoch 80/100  training loss 2.151589
+  Epoch 90/100  training loss 2.149676
+  Epoch 100/100  training loss 2.143709
+  ID rejected 0.35% | OOD rejected 46.39% | OOD AUROC 0.9909
+q=0.9  run 3/5  seed=1032962188
+  Epoch 1/100  training loss 4.111839
+  Epoch 10/100  training loss 2.357831
+  Epoch 20/100  training loss 2.260739
+  Epoch 30/100  training loss 2.230671
+  Epoch 40/100  training loss 2.190289
+  Epoch 50/100  training loss 2.180373
+  Epoch 60/100  training loss 2.164338
+  Epoch 70/100  training loss 2.156382
+  Epoch 80/100  training loss 2.150358
+  Epoch 90/100  training loss 2.145797
+  Epoch 100/100  training loss 2.146954
+  ID rejected 0.26% | OOD rejected 51.60% | OOD AUROC 0.9940
+q=0.9  run 4/5  seed=3094217315
+  Epoch 1/100  training loss 4.046404
+  Epoch 10/100  training loss 2.368321
+  Epoch 20/100  training loss 2.268941
+  Epoch 30/100  training loss 2.226670
+  Epoch 40/100  training loss 2.193735
+  Epoch 50/100  training loss 2.172889
+  Epoch 60/100  training loss 2.165520
+  Epoch 70/100  training loss 2.158759
+  Epoch 80/100  training loss 2.150280
+  Epoch 90/100  training loss 2.148376
+  Epoch 100/100  training loss 2.143498
+  ID rejected 0.30% | OOD rejected 29.73% | OOD AUROC 0.9869
+q=0.9  run 5/5  seed=967430873
+  Epoch 1/100  training loss 4.186956
+  Epoch 10/100  training loss 2.384066
+  Epoch 20/100  training loss 2.255595
+  Epoch 30/100  training loss 2.225674
+  Epoch 40/100  training loss 2.201815
+  Epoch 50/100  training loss 2.179136
+  Epoch 60/100  training loss 2.164609
+  Epoch 70/100  training loss 2.157711
+  Epoch 80/100  training loss 2.153171
+  Epoch 90/100  training loss 2.147352
+  Epoch 100/100  training loss 2.144687
+  ID rejected 0.21% | OOD rejected 25.77% | OOD AUROC 0.9691

@@ -33,6 +33,14 @@ Use `q=0` (the head's default) for TP and `q=0.5` for biweight.
 When loading a state dictionary, construct the head with the same q used for
 training.
 
+`FashionMNIST_QGDA.ipynb` follows `../simplex-lda/FashionMNIST_SIGReg.ipynb`
+with its convolutional encoder, 9D embeddings, fixed uniform priors, and
+100-epoch training on all 60,000 training examples. It uses
+`SimplexQGaussianHead` and `QGaussianRegFYLoss` with configurable `Q` and
+`QREG_WEIGHT` (defaults `0.5` and `1.0`). It reports overall accuracy and
+coverage, conditional prediction metrics, PCA embeddings, and confidence and
+reliability plots. It reuses the sibling Fashion-MNIST cache when available.
+
 `DeepQGaussian.ipynb` follows `DeepTPDA.ipynb` with the same three TP input
 classes and two-hidden-layer backbone, using the fixed simplex head and
 `QGaussianRegFYLoss` from `qgda.py`. Set `q < 1` (default `0.5`) and
@@ -41,11 +49,10 @@ It reports accuracy and coverage and plots learned embeddings, support
 boundaries, decision regions, and training curves.
 
 `Synthetic_TPReg.ipynb` and `Synthetic_QGaussianReg.ipynb` compare joint FY
-loss against FY plus class-wise CF matching at `q=0` and `q=0.5`, respectively,
-under matched initialization and batch order. They include support-aware
-predictions, training history, and embedding snapshots. Both use the shared
-head with an explicit q. Their density plots remain specialized to their
-stated q values.
+loss against FY plus class-wise CF matching under matched initialization and
+batch order. They include support-aware predictions, training history, and
+embedding snapshots. The TP comparison uses `q=0`. The q-Gaussian comparison
+defaults to fixed `Q = 0.9` and uses it for the head, CF target, and decision plots.
 
 `ClasswiseQGaussianReg` and `QGaussianRegFYLoss` in `qgda.py` accept
 `q < 1` (default `0.5`); pass `q=0` for TP. Residuals use fixed class centers
